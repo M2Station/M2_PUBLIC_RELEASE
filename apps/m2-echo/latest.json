@@ -1,16 +1,17 @@
 {
     "app":  "M2_ECHO",
-    "version":  "0.1.14",
-    "tag":  "m2-echo-v0.1.14",
-    "publishedAt":  "2026-11-27T08:45:56Z",
-    "releaseUrl":  "https://github.com/M2Station/M2_PUBLIC_RELEASE/releases/tag/m2-echo-v0.1.14",
-    "notes":  "M2 ECHO v0.1.14",
+    "version":  "0.1.16",
+    "tag":  "m2-echo-v0.1.16",
+    "publishedAt":  "2026-11-30T08:06:15Z",
+    "releaseUrl":  "https://github.com/M2Station/M2_PUBLIC_RELEASE/releases/tag/m2-echo-v0.1.16",
+    "notes":  "M2 ECHO v0.1.16",
     "assets":  [
                    {
-                       "name":  "M2_ECHO-v0.1.14-portable-x64.zip",
-                       "url":  "https://github.com/M2Station/M2_PUBLIC_RELEASE/releases/download/m2-echo-v0.1.14/M2_ECHO-v0.1.14-portable-x64.zip",
-                       "size":  12681218,
-                       "sha256":  "0208782d13bad64428543f4d2404125729cd01cb9b71d8bd8009840c67aa050f"
+                       "name":  "M2_ECHO-v0.1.16-portable-x64.zip",
+                       "url":  "https://github.com/M2Station/M2_PUBLIC_RELEASE/releases/download/m2-echo-v0.1.16/M2_ECHO-v0.1.16-portable-x64.zip",
+                       "size":  16051643,
+                       "sha256":  "d591cf40f113e74bcfbdf883fd2116dc7d83349df3b0bbb27ca602452d25e7f7",
+                       "arch":  "x64"
                    }
                ]
 }
