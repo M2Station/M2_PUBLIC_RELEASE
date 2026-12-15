@@ -1,34 +1,34 @@
 {
     "app":  "M2_APEX",
-    "version":  "0.5.47",
-    "tag":  "m2-apex-v0.5.47",
-    "publishedAt":  "2026-12-15T07:31:39Z",
-    "releaseUrl":  "https://github.com/M2Station/M2_PUBLIC_RELEASE/releases/tag/m2-apex-v0.5.47",
-    "notes":  "M2_APEX v0.5.47",
+    "version":  "0.5.48",
+    "tag":  "m2-apex-v0.5.48",
+    "publishedAt":  "2026-12-15T12:14:27Z",
+    "releaseUrl":  "https://github.com/M2Station/M2_PUBLIC_RELEASE/releases/tag/m2-apex-v0.5.48",
+    "notes":  "M2_APEX v0.5.48",
     "assets":  [
                    {
-                       "name":  "M2_APEX-0.5.47-Setup-arm64.exe",
-                       "url":  "https://github.com/M2Station/M2_PUBLIC_RELEASE/releases/download/m2-apex-v0.5.47/M2_APEX-0.5.47-Setup-arm64.exe",
-                       "size":  68941559,
-                       "sha256":  "8c813e2d4f045130ea5e6f3ba056911b332e45e2a11748e7d38aa7265740161c"
+                       "name":  "M2_APEX-0.5.48-Setup-arm64.exe",
+                       "url":  "https://github.com/M2Station/M2_PUBLIC_RELEASE/releases/download/m2-apex-v0.5.48/M2_APEX-0.5.48-Setup-arm64.exe",
+                       "size":  68942661,
+                       "sha256":  "11ee64a12065d23752bc1d95f9c550a3f5a180a107276b4e06b48eba274b2390"
                    },
                    {
-                       "name":  "M2_APEX-0.5.47-Setup-x64.exe",
-                       "url":  "https://github.com/M2Station/M2_PUBLIC_RELEASE/releases/download/m2-apex-v0.5.47/M2_APEX-0.5.47-Setup-x64.exe",
-                       "size":  73918140,
-                       "sha256":  "45f0391e3732c9cb61e7b25d6207c7b0ffd7db8e02b5ef7e2962591b92662e97"
+                       "name":  "M2_APEX-0.5.48-Setup-x64.exe",
+                       "url":  "https://github.com/M2Station/M2_PUBLIC_RELEASE/releases/download/m2-apex-v0.5.48/M2_APEX-0.5.48-Setup-x64.exe",
+                       "size":  73919091,
+                       "sha256":  "af93994fe2847391f3be5baff3fbd85331292d8d25467455da82c3510ccfa9d4"
                    },
                    {
-                       "name":  "M2_APEX-0.5.47-win-arm64.exe",
-                       "url":  "https://github.com/M2Station/M2_PUBLIC_RELEASE/releases/download/m2-apex-v0.5.47/M2_APEX-0.5.47-win-arm64.exe",
-                       "size":  76000764,
-                       "sha256":  "615a4e6bc4ae66e8d54b11a503f98b76026d284d0d0ff8aa97516340077850ae"
+                       "name":  "M2_APEX-0.5.48-win-arm64.exe",
+                       "url":  "https://github.com/M2Station/M2_PUBLIC_RELEASE/releases/download/m2-apex-v0.5.48/M2_APEX-0.5.48-win-arm64.exe",
+                       "size":  76005372,
+                       "sha256":  "4625efceec9eca432f4f37b2fd2434da4d328eee15d0013b2c17d9f738a00f1c"
                    },
                    {
-                       "name":  "M2_APEX-0.5.47-win-x64.exe",
-                       "url":  "https://github.com/M2Station/M2_PUBLIC_RELEASE/releases/download/m2-apex-v0.5.47/M2_APEX-0.5.47-win-x64.exe",
-                       "size":  80258507,
-                       "sha256":  "275cd91b35e1acfbd83e5bf49cb1f309769e659b38b315c27ff8514eb2a068e7"
+                       "name":  "M2_APEX-0.5.48-win-x64.exe",
+                       "url":  "https://github.com/M2Station/M2_PUBLIC_RELEASE/releases/download/m2-apex-v0.5.48/M2_APEX-0.5.48-win-x64.exe",
+                       "size":  80263115,
+                       "sha256":  "958edb94c4a4cd156a08647572a033a54d2d8f047325d29e6e010f7ee9a93a0b"
                    }
                ]
 }
